@@ -26,3 +26,6 @@ The line is also printed to stdout.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+[![rank](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/chenqingxu1/houseplant-1217/rank.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+[![reward](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/chenqingxu1/houseplant-1217/reward.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
